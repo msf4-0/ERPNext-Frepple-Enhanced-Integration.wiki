@@ -1,4 +1,4 @@
-## Welcome to the ERPNext-Frepple enhanced integration wiki
+Welcome to the ERPNext-Frepple enhanced integration wiki
 
 ## Data mapping between ERPNext and Frepple custom app
 
