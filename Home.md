@@ -1,2 +1,2 @@
 Welcome to the ERPNext-Frepple-Enhanced-Integration wiki!
-![ERPNext-Frepple Mapping](https://user-images.githubusercontent.com/108999556/188248232-b427999c-7c99-4b62-93bb-7350c2898704.png)
+![ERPNext-Frepple Mapping](https://user-images.githubusercontent.com/108999556/188248729-08286bfc-b42a-44b9-aa5c-5c32cecb47ab.jpg)
