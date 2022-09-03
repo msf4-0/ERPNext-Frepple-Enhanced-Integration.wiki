@@ -2,4 +2,4 @@ Welcome to the ERPNext-Frepple enhanced integration wiki
 
 ## Data mapping between ERPNext and Frepple custom app
 
-![ERPNext-Frepple Mapping2](https://user-images.githubusercontent.com/108999556/188281496-2e5bb37f-fc2a-40eb-95c8-fa669f9a587c.jpg)
+![ERPNext-Frepple Mapping 2 - with fetching rules](https://user-images.githubusercontent.com/108999556/188282448-4b43abfc-d0eb-450b-99f5-2ba0ec2bca21.jpg)
